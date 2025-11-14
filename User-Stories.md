@@ -37,7 +37,7 @@ Som sælger skal jeg kunne se relevant information som fx dækningsgrad, priser 
 _________________________________________________________
 
 ## US-7
-Som sælger skal jeg kunne se relevant information som fx dækningsgrad, priser og anden relevant information. Dette opdateres dynamisk ved ændring i tilbud.
+Som sælger skal jeg kunne skrive til mine kunder for at opdatere dem regelmæssigt. Dette inkluderer status på projekt, levering & anden relevant information.
 
 _________________________________________________________
 
