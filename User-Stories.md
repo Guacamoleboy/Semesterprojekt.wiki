@@ -37,7 +37,7 @@ Som sælger skal jeg kunne se relevant information som fx dækningsgrad, priser 
 _________________________________________________________
 
 ## US-7
-Som sælger skal jeg kunne skrive til mine kunder for at opdatere dem regelmæssigt. Dette inkluderer status på projekt, levering & anden relevant information.
+Som kunde skal jeg kunne søge efter mit tilbuds ID og se status samt acceptere / ikke acceptere et tilbud i sidste ende som er afsendt af en medarbejder.
 
 _________________________________________________________
 
